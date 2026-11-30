@@ -1,0 +1,1 @@
+import{t as e}from"./quiz-client.CwD3Jlfz.js";var t=document.querySelector(`.guide-quiz`);if(t){let n=t.querySelectorAll(`.q`).length;e(t,{key:`guide-check:${t.dataset.slug}`,howto:`${n} questions on this guide's provisions. Choose an answer to check it at once: each answer shows the law’s own words.`})}
