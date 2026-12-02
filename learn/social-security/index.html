@@ -130,4 +130,27 @@
         watch();
         new MutationObserver(watch).observe(main, { childList: true, subtree: true });
       })();
-    </script></body></html><script type="module" src="/_astro/_slug_.astro_astro_type_script_index_0_lang.BRPag3HB.js"></script>
+    </script><script>(function(){const counter = {"endpoint":"https://vivekchavan.goatcounter.com/count","host":"labour-codes-by-vivek.github.io"};
+
+      (() => {
+        // counts a visit with GoatCounter, on the published site only. It sends the page's path (never what follows
+        // "?", so words typed into Search or Ask stay here), its title, the other site that linked here, if any, and
+        // the screen size; no cookie, nothing stored on the device, and no outside script runs on the page
+        if (location.host !== counter.host || navigator.webdriver) return;
+        const q = new URLSearchParams({ p: location.pathname, t: document.title });
+        try {
+          const from = new URL(document.referrer);
+          if (from.host !== location.host) q.set('r', from.origin + from.pathname);
+        } catch (e) {}
+        q.set('s', [screen.width, screen.height, window.devicePixelRatio || 1].join(','));
+        q.set('rnd', Math.random().toString(36).slice(2));
+        const send = () => {
+          const img = new Image();
+          img.referrerPolicy = 'no-referrer';
+          img.src = `${counter.endpoint}?${q}`;
+        };
+        // a page the browser prepared ahead of time is counted only when the reader opens it
+        if (document.prerendering) document.addEventListener('prerenderingchange', send, { once: true });
+        else send();
+      })();
+    })();</script></body></html><script type="module" src="/_astro/_slug_.astro_astro_type_script_index_0_lang.BRPag3HB.js"></script>
